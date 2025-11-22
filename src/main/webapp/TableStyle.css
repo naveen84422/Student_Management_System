@@ -1,0 +1,76 @@
+/* Table styling */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Table header */
+th {
+    background-color:rgb(71, 180, 113);
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Table rows */
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Alternate row colors */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Hover effect */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Action links */
+a {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Update button */
+a.update {
+    background-color: #ffc107;
+    color: white;
+}
+
+a.update:hover {
+    background-color: #e0a800;
+}
+
+/* Delete button */
+a.delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+a.delete:hover {
+    background-color: #c82333;
+}
+
+/* ADD button row */
+.add-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background-color: #218838;
+}
